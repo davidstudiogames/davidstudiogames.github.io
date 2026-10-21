@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://davidstudiogames.github.io/sitemap.xml
