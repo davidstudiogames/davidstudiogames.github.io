@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Connecting · David Studio Games</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main class="doc">
+  <h1>Connecting…</h1>
+  <p id="msg">Handing the sign-in result to the David Studio Games tool on this computer.</p>
+</main>
+<script>
+  // Owner-only OAuth hand-off: forwards the one-time code to the studio tool listening on this same computer
+  // (http://localhost:8766). The code is useless without the app secret, which never leaves that computer.
+  // Nothing is stored or sent anywhere else.
+  (function () {
+    var q = window.location.search;
+    if (!/[?&](code|error)=/.test(q)) {
+      document.getElementById("msg").textContent = "Nothing to do here.";
+      return;
+    }
+    window.location.replace("http://localhost:8766/" + q);
+  })();
+</script>
+</body>
+</html>
