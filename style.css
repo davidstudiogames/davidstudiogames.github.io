@@ -25,6 +25,7 @@ section h2{font-size:clamp(26px,4vw,36px);margin:0 0 18px}
 .card{background:var(--navy2);border:1px solid var(--line);border-radius:18px;padding:22px}
 .card h3{font-size:22px;margin:6px 0 8px;color:var(--text)}
 .card p{margin:0;color:var(--muted);font-size:15.5px}
+.card p.store{margin-top:12px}.card p.store a{font-weight:700}
 .pill{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--navy);background:var(--gold);border-radius:99px;padding:3px 10px}
 .links{display:flex;flex-wrap:wrap;gap:12px}
 .links a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:14px;background:var(--navy2);border:1px solid var(--line);color:var(--text);text-decoration:none;font-weight:700}
